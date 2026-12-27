@@ -12,6 +12,12 @@
     showToast._t = setTimeout(() => toastEl.classList.remove('show'), 2500);
   }
 
+  function trackEvent(eventName, params = {}) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', eventName, params);
+    }
+  }
+
   document.getElementById('year').textContent = new Date().getFullYear();
 
   function easeOutQuart(t) {
@@ -544,6 +550,7 @@
   if (sendWaBriefBtn) {
     sendWaBriefBtn.addEventListener('click', () => {
       const note = (briefNameInput?.value || '').trim();
+      trackEvent('whatsapp_brief_click', { service: selectedService });
       const msg = note
         ? `Assalam-o-Alaikum Farhan Ali! I'm interested in: ${selectedService}. Details: ${note}`
         : `Assalam-o-Alaikum Farhan Ali! I'd like to discuss: ${selectedService}.`;
@@ -553,6 +560,7 @@
 
   // ================= 12. UNIVERSAL COPY BUTTONS WITH CHECKMARK MORPH =================
   function copyText(text, label, btnEl) {
+    trackEvent('copy_contact', { label: label || text });
     navigator.clipboard?.writeText(text).then(() => {
       showToast(`Copied ${label || text}`);
       if (btnEl && btnEl.classList.contains('copy-chip')) {
@@ -581,10 +589,19 @@
 
   document.querySelectorAll('[data-lightbox]').forEach((item) => {
     item.addEventListener('click', () => {
+      trackEvent('gallery_open', { image: item.dataset.lightbox });
       lightboxImg.src = item.dataset.lightbox;
       lightboxCaption.textContent = item.dataset.caption || '';
       lightboxModal.classList.add('open');
       lightboxModal.setAttribute('aria-hidden', 'false');
+    });
+  });
+
+  // Track outbound social & CTA clicks in GA4
+  document.querySelectorAll('.social-open-btn, .project-links a, .hero-cta a, .phone-callout-number').forEach((link) => {
+    link.addEventListener('click', () => {
+      const brand = link.closest('.social-card')?.dataset.brand || 'link';
+      trackEvent('outbound_click', { destination: link.getAttribute('href'), brand });
     });
   });
 

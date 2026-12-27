@@ -8,9 +8,9 @@
   "theme_color": "#5b21b6",
   "icons": [
     {
-      "src": "./assets/pharnix-logo.png",
-      "sizes": "192x192",
-      "type": "image/png"
+      "src": "./assets/pharnix-logo.webp",
+      "sizes": "256x256",
+      "type": "image/webp"
     }
   ]
 }
