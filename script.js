@@ -259,7 +259,13 @@
         const ny = (e.clientY - rect.top) / rect.height - 0.5;
         depthEls.forEach((el) => {
           const depth = parseFloat(el.dataset.depth) || 10;
-          el.style.transform = `translate3d(${(nx * depth).toFixed(1)}px, ${(ny * depth).toFixed(1)}px, 0)`;
+          const tx = (nx * depth).toFixed(1);
+          const ty = (ny * depth).toFixed(1);
+          if (el.classList.contains('orbit-node')) {
+            el.style.transform = `translate(calc(-50% + ${tx}px), calc(-50% + ${ty}px))`;
+          } else {
+            el.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
+          }
         });
       }, { passive: true });
 
