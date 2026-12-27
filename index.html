@@ -290,37 +290,53 @@
         </div>
       </div>
 
-      <!-- EXECUTIVE EDITORIAL PORTRAIT SHOWCASE -->
-      <div class="hero-visual hero-anim" data-parallax="-0.06">
-        <div class="portrait-showcase">
-          <div class="portrait-frame">
-            <img src="./assets/farhan-ali.jpg" alt="Farhan Ali — Full-Stack Developer &amp; Founder of PharNix" />
-            <div class="portrait-top-tag mono">
-              <span class="live-dot"></span>
-              <span>PHARNIX STUDIO</span>
+      <!-- LUXURY ARCHITECTURAL CUTOUT HERO STAGE (TRANSPARENT PNG) -->
+      <div class="hero-visual hero-anim">
+        <div class="hero-cutout-stage">
+          <div class="cutout-visual-wrap">
+            <div class="cutout-backdrop" data-parallax="0.04">
+              <div class="cutout-halo" aria-hidden="true"></div>
+              <svg class="cutout-orbit" viewBox="0 0 400 400" aria-hidden="true">
+                <circle cx="200" cy="200" r="176" fill="none" stroke="rgba(109, 40, 217, 0.16)" stroke-width="1" stroke-dasharray="6 8" />
+                <circle cx="200" cy="200" r="142" fill="none" stroke="rgba(15, 23, 42, 0.07)" stroke-width="1" />
+              </svg>
+              <div class="cutout-watermark mono" aria-hidden="true">FARHAN ALI</div>
             </div>
-          </div>
 
-          <a href="https://pharnix.com" target="_blank" rel="noopener noreferrer" class="floating-founder-card">
-            <div class="founder-card-logo">
-              <img src="./assets/pharnix-logo.png" alt="PharNix" />
+            <img
+              src="./assets/farhan-hero.png"
+              alt="Farhan Ali — Full-Stack Software Developer and Founder of PharNix"
+              class="hero-cutout-img"
+              fetchpriority="high"
+              data-parallax="-0.045"
+            />
+
+            <div class="float-pill-top" data-parallax="-0.07">
+              <span class="live-dot"></span>
+              <span class="mono">PHARNIX · FOUNDER &amp; CEO</span>
             </div>
-            <div class="founder-card-text">
-              <span class="founder-eyebrow mono">FLAGSHIP SOFTWARE</span>
-              <strong>PharNix · Smart Pharmacy</strong>
-            </div>
-            <span class="founder-arrow" aria-hidden="true">↗</span>
-          </a>
+
+            <a href="https://pharnix.com" target="_blank" rel="noopener noreferrer" class="floating-founder-card" data-parallax="-0.025">
+              <div class="founder-card-logo">
+                <img src="./assets/pharnix-logo.png" alt="PharNix" />
+              </div>
+              <div class="founder-card-text">
+                <span class="founder-eyebrow mono">FLAGSHIP SOFTWARE</span>
+                <strong>PharNix · 1,000+ Pharmacies</strong>
+              </div>
+              <span class="founder-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
 
           <div class="portrait-stats-strip">
             <div>
-              <span class="mono strip-label">SPECIALTY</span>
+              <span class="mono strip-label">CORE STACK</span>
               <strong class="strip-value">PHP · MySQL · SaaS</strong>
             </div>
             <span class="strip-sep"></span>
             <div>
-              <span class="mono strip-label">ROLE</span>
-              <strong class="strip-value">Founder &amp; Engineer</strong>
+              <span class="mono strip-label">SPECIALTY</span>
+              <strong class="strip-value">FBR POS &amp; Web Systems</strong>
             </div>
           </div>
         </div>
@@ -359,11 +375,11 @@
       <div class="about-grid">
         <div class="about-photo-card reveal img-reveal">
           <div class="about-photo-wrap">
-            <img src="./assets/farhan-ali.jpg" alt="Farhan Ali at PharNix Studio" data-parallax="-0.04" />
+            <img src="./assets/farhan-studio-2.jpg" alt="Farhan Ali — Code Innovate Grow at PharNix Studio" data-parallax="-0.04" />
           </div>
           <div class="about-photo-caption">
-            <span class="mono">FARHAN ALI &nbsp;·&nbsp; FOUNDER &amp; CEO</span>
-            <p>Web Development · PHP &amp; MySQL · Software Engineering · Tech Innovation</p>
+            <span class="mono">FARHAN ALI &nbsp;·&nbsp; CODE · INNOVATE · GROW</span>
+            <p>Web Development · PHP &amp; MySQL · Software Engineering · PharNix Studio</p>
           </div>
         </div>
 
@@ -624,15 +640,23 @@
 
       <div class="gallery-grid" data-stagger>
         <button class="gallery-item span-2 reveal img-reveal" type="button" data-lightbox="./assets/farhan-ali.jpg" data-caption="Farhan Ali — Founder &amp; CEO of PharNix">
-          <img src="./assets/farhan-ali.jpg" alt="Farhan Ali Studio Portrait" />
+          <img src="./assets/farhan-ali.jpg" alt="Farhan Ali Studio Portrait" loading="lazy" />
           <div class="gallery-overlay">
             <span>Farhan Ali</span>
             <small>Founder &amp; CEO · PharNix Studio</small>
           </div>
         </button>
 
+        <button class="gallery-item span-2 reveal img-reveal" type="button" data-lightbox="./assets/farhan-studio-2.jpg" data-caption="Farhan Ali — Code, Innovate, Grow">
+          <img src="./assets/farhan-studio-2.jpg" alt="Farhan Ali Studio Workspace Portrait" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Code · Innovate · Grow</span>
+            <small>PharNix Engineering Studio</small>
+          </div>
+        </button>
+
         <button class="gallery-item span-2 reveal img-reveal" type="button" data-lightbox="./assets/pharnix-official-banner.png" data-caption="PharNix — Official Smart Pharmacy &amp; FBR POS Platform">
-          <img src="./assets/pharnix-official-banner.png" alt="PharNix Official Banner" />
+          <img src="./assets/pharnix-official-banner.png" alt="PharNix Official Banner" loading="lazy" />
           <div class="gallery-overlay">
             <span>PharNix Official</span>
             <small>pharnix.com · 1,000+ Pharmacies</small>
@@ -640,23 +664,23 @@
         </button>
 
         <button class="gallery-item span-2 reveal img-reveal" type="button" data-lightbox="./assets/real-workspace.jpg" data-caption="Minimalist Full-Stack Development Workspace">
-          <img src="./assets/real-workspace.jpg" alt="Developer Laptop Workspace" />
+          <img src="./assets/real-workspace.jpg" alt="Developer Laptop Workspace" loading="lazy" />
           <div class="gallery-overlay">
             <span>Dev Workspace</span>
             <small>Web &amp; SaaS Engineering</small>
           </div>
         </button>
 
-        <button class="gallery-item reveal img-reveal" type="button" data-lightbox="./assets/real-pos.jpg" data-caption="Retail Point of Sale &amp; Fast Billing Counter">
-          <img src="./assets/real-pos.jpg" alt="Retail POS Checkout Counter" />
+        <button class="gallery-item span-2 reveal img-reveal" type="button" data-lightbox="./assets/real-pos.jpg" data-caption="Retail Point of Sale &amp; Fast Billing Counter">
+          <img src="./assets/real-pos.jpg" alt="Retail POS Checkout Counter" loading="lazy" />
           <div class="gallery-overlay">
             <span>POS Billing</span>
             <small>Counter Experience</small>
           </div>
         </button>
 
-        <button class="gallery-item reveal img-reveal" type="button" data-lightbox="./assets/real-analytics.jpg" data-caption="Performance Monitoring &amp; Real-Time Metrics">
-          <img src="./assets/real-analytics.jpg" alt="Analytics Dashboard Screen" />
+        <button class="gallery-item span-2 reveal img-reveal" type="button" data-lightbox="./assets/real-analytics.jpg" data-caption="Performance Monitoring &amp; Real-Time Metrics">
+          <img src="./assets/real-analytics.jpg" alt="Analytics Dashboard Screen" loading="lazy" />
           <div class="gallery-overlay">
             <span>Analytics</span>
             <small>Reports &amp; Insights</small>

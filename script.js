@@ -104,7 +104,7 @@
     chartObs.observe(showcaseEl);
   }
 
-  // ================= 3. SCROLL PROGRESS, NAVBAR, BACK-TO-TOP & PARALLAX =================
+  // ================= 3. LUXURY DAMPED SCROLL PARALLAX, NAVBAR & BACK-TO-TOP =================
   const scrollBar = document.getElementById('scroll-progress');
   const navbar = document.getElementById('navbar');
   const backToTop = document.getElementById('back-to-top');
@@ -114,22 +114,24 @@
   const navLinks = Array.from(document.querySelectorAll('.nav-links a[data-nav]'));
   const sections = navLinks.map((a) => document.getElementById(a.dataset.nav)).filter(Boolean);
 
-  let ticking = false;
+  let targetScrollY = window.scrollY;
+  let smoothScrollY = window.scrollY;
+  let rafId = null;
 
-  function onScrollFrame() {
-    const scrollY = window.scrollY;
+  function renderScrollEffects() {
+    smoothScrollY += (targetScrollY - smoothScrollY) * 0.12;
     const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-    const ratio = Math.min(1, Math.max(0, scrollY / maxScroll));
+    const ratio = Math.min(1, Math.max(0, targetScrollY / maxScroll));
 
     // Top bar & progress ring
     scrollBar.style.width = `${(ratio * 100).toFixed(2)}%`;
     ringFill.style.strokeDashoffset = (ringCircumference * (1 - ratio)).toFixed(2);
-    navbar.classList.toggle('scrolled', scrollY > 40);
-    backToTop.classList.toggle('visible', scrollY > 360);
+    navbar.classList.toggle('scrolled', targetScrollY > 40);
+    backToTop.classList.toggle('visible', targetScrollY > 360);
 
     // Scroll-spy active nav item
     let activeId = '';
-    const checkPos = scrollY + window.innerHeight * 0.3;
+    const checkPos = targetScrollY + window.innerHeight * 0.3;
     sections.forEach((sec) => {
       if (sec.offsetTop <= checkPos) activeId = sec.id;
     });
@@ -137,26 +139,36 @@
       link.classList.toggle('active', link.dataset.nav === activeId);
     });
 
-    // Subtle soft parallax on desktop only
+    // Silky damped parallax on desktop (preserves horizontal centering for hero-cutout-img)
     if (!reducedMotion && window.innerWidth >= 900) {
       parallaxItems.forEach((el) => {
         const speed = parseFloat(el.dataset.parallax) || 0;
         const rect = el.getBoundingClientRect();
-        const offset = (rect.top - window.innerHeight * 0.4) * speed;
-        el.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
+        const delta = (smoothScrollY - targetScrollY) * 0.15;
+        const offset = ((rect.top - window.innerHeight * 0.42) * speed) + delta * speed * 4;
+        if (el.classList.contains('hero-cutout-img')) {
+          el.style.transform = `translate3d(-50%, ${offset.toFixed(1)}px, 0)`;
+        } else {
+          el.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
+        }
       });
     }
 
-    ticking = false;
+    if (Math.abs(targetScrollY - smoothScrollY) > 0.4) {
+      rafId = requestAnimationFrame(renderScrollEffects);
+    } else {
+      smoothScrollY = targetScrollY;
+      rafId = null;
+    }
   }
 
   window.addEventListener('scroll', () => {
-    if (!ticking) {
-      ticking = true;
-      requestAnimationFrame(onScrollFrame);
+    targetScrollY = window.scrollY;
+    if (!rafId) {
+      rafId = requestAnimationFrame(renderScrollEffects);
     }
   }, { passive: true });
-  onScrollFrame();
+  renderScrollEffects();
 
   backToTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });

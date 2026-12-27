@@ -7,9 +7,19 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://dev-farhanali.github.io/assets/farhan-hero.png</image:loc>
+      <image:title>Farhan Ali — Full-Stack Developer Portrait Cutout</image:title>
+      <image:caption>Farhan Ali, Full-Stack Developer and Founder of PharNix</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://dev-farhanali.github.io/assets/farhan-ali.jpg</image:loc>
       <image:title>Farhan Ali — Full-Stack Developer and Founder of PharNix</image:title>
       <image:caption>Official studio portrait of Farhan Ali, Founder and CEO of PharNix (pharnix.com)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dev-farhanali.github.io/assets/farhan-studio-2.jpg</image:loc>
+      <image:title>Farhan Ali — Code Innovate Grow at PharNix Studio</image:title>
+      <image:caption>Farhan Ali working at PharNix software engineering studio</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://dev-farhanali.github.io/assets/pharnix-official-banner.png</image:loc>
