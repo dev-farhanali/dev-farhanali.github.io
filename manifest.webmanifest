@@ -1,0 +1,16 @@
+{
+  "name": "Farhan Ali — Developer & PharNix Founder",
+  "short_name": "Farhan Ali",
+  "description": "Official portfolio of Farhan Ali, Full-Stack Developer and Founder & CEO of PharNix (pharnix.com).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafb",
+  "theme_color": "#5b21b6",
+  "icons": [
+    {
+      "src": "./assets/pharnix-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

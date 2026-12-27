@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://dev-farhanali.github.io/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://dev-farhanali.github.io/assets/farhan-ali.jpg</image:loc>
+      <image:title>Farhan Ali — Full-Stack Developer and Founder of PharNix</image:title>
+      <image:caption>Official studio portrait of Farhan Ali, Founder and CEO of PharNix (pharnix.com)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dev-farhanali.github.io/assets/pharnix-official-banner.png</image:loc>
+      <image:title>PharNix — Smart Pharmacy Management and POS System</image:title>
+      <image:caption>Official banner of PharNix pharmacy software built by Farhan Ali</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dev-farhanali.github.io/assets/pharnix-logo.png</image:loc>
+      <image:title>PharNix Official Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dev-farhanali.github.io/assets/real-pos.jpg</image:loc>
+      <image:title>Retail Point of Sale Billing System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dev-farhanali.github.io/assets/real-workspace.jpg</image:loc>
+      <image:title>Farhan Ali Software Development Workspace</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dev-farhanali.github.io/assets/real-analytics.jpg</image:loc>
+      <image:title>SaaS Analytics and Performance Metrics</image:title>
+    </image:image>
+  </url>
+</urlset>

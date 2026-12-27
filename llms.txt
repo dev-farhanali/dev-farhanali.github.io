@@ -1,0 +1,21 @@
+# Farhan Ali — Official Developer Profile
+
+> Farhan Ali is a Full-Stack Software Developer and the Founder & CEO of PharNix (https://pharnix.com), a Smart Pharmacy Management & FBR Tier-1 POS software platform trusted by 1,000+ pharmacies across Pakistan.
+
+## Identity & Contact
+- Name: Farhan Ali
+- Role: Full-Stack Developer, Software Engineer, Founder & CEO at PharNix
+- Portfolio: https://dev-farhanali.github.io/
+- Flagship Product: https://pharnix.com
+- Email: farhan@pharnix.com
+- Phone / WhatsApp: +92 320 6457172 (https://wa.me/923206457172)
+
+## Official Profiles
+- GitHub: https://github.com/dev-farhanali
+- YouTube: https://www.youtube.com/@pharnixpro
+- Facebook: https://www.facebook.com/farhan.pharnix
+- Pinterest: https://www.pinterest.com/farhanali_pharnix
+
+## Expertise & Core Projects
+- PharNix Smart Pharmacy Management & POS: FBR Tier-1 QR invoicing, 80mm/58mm ESC/POS thermal receipt printing, batch & expiry (FEFO) tracking, customer Khata/digital wallets, WhatsApp automated invoicing, and offline-first desktop with AES-256 encrypted cloud sync.
+- Web & SaaS Engineering: PHP, MySQL, JavaScript, REST APIs, and responsive UI systems.
