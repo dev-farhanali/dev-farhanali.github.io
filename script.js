@@ -146,11 +146,7 @@
         const rect = el.getBoundingClientRect();
         const delta = (smoothScrollY - targetScrollY) * 0.15;
         const offset = ((rect.top - window.innerHeight * 0.42) * speed) + delta * speed * 4;
-        if (el.classList.contains('hero-cutout-img')) {
-          el.style.transform = `translate3d(-50%, ${offset.toFixed(1)}px, 0)`;
-        } else {
-          el.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
-        }
+        el.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
       });
     }
 
